@@ -133,10 +133,10 @@
         
         .activity {
             flex: 1;
-            min-width: 250px;
-            max-width: 300px;
+            min-width: 220px;
+            max-width: 250px;
             text-align: center;
-            padding: 1.5rem;
+            padding: 1.2rem;
             border-radius: 10px;
             background-color: white;
             box-shadow: 0 5px 15px rgba(0,0,0,0.05);
@@ -157,12 +157,38 @@
         .activity:nth-child(9) { animation: fadeIn 1s ease forwards 1.7s; border-top: 3px solid var(--neon-green); }
         
         .activity:hover { transform: translateY(-5px); box-shadow: 0 8px 20px rgba(0,0,0,0.1); }
-        .activity svg { width: 60px; height: 60px; margin-bottom: 1rem; }
-        .activity h3 { font-family: 'Montserrat', sans-serif; font-weight: 400; margin-bottom: 0.5rem; }
-        .activity p { font-size: 0.7rem; font-weight: 300; }
+        
+        .activity svg {
+            width: 50px;
+            height: 50px;
+            margin-bottom: 0.8rem;
+        }
+        
+        .activity h3 {
+            font-family: 'Montserrat', sans-serif;
+            font-weight: 400;
+            margin-bottom: 0.5rem;
+            font-size: 0.9rem;
+        }
+        
+        .activity p {
+            font-size: 0.7rem;
+            font-weight: 300;
+        }
         
         .event-details { text-align: center; margin-bottom: 2rem; opacity: 0; transform: translateY(20px); animation: fadeIn 1s ease forwards 1.8s; }
-        .date, .location { font-family: 'Montserrat', sans-serif; font-weight: 300; margin-bottom: 0.5rem; }
+        
+        .date, .location {
+            font-family: 'Montserrat', sans-serif;
+            font-weight: 300;
+            margin-bottom: 0.5rem;
+        }
+
+        .event-note {
+            font-size: 0.8rem;
+            color: #888;
+            margin-top: 0.5rem;
+        }
         
         .register-btn { display: inline-block; margin-top: 1.5rem; padding: 0.8rem 2rem; background-color: white; color: var(--text-color); text-decoration: none; border-radius: 50px; font-family: 'Montserrat', sans-serif; font-weight: 400; border: 1px solid var(--text-color); transition: all 0.3s ease; position: relative; overflow: hidden; z-index: 1; opacity: 0; transform: translateY(20px); animation: fadeIn 1s ease forwards 1.9s; }
         .register-btn:before { content: ''; position: absolute; top: 0; left: 0; width: 0%; height: 100%; background: linear-gradient(90deg, var(--neon-blue), var(--neon-pink), var(--neon-green)); transition: all 0.3s ease; z-index: -1; }
@@ -196,8 +222,8 @@
             <h1>RAVE KAWAII</h1>
             <div class="philosophy">
                 <p>La filosofía kawaii es una forma delicada y poderosa de estar en el mundo.</p>
-                <p>Nacida en la cultura japonesa, esta mirada celebra la ternura, la proximidad, la vulnerabilidad y los gestos suaves como formas legítimas de conexión humana. Kawaii significa crear espacios donde el alma pueda respirar sin miedo, donde el juego, la belleza sencilla y el afecto sin exigencias nos acerquen.</p>
-                <p>Es una resistencia amable frente a la dureza del mundo moderno: una manera de cuidar, de mirar, de tocar, de decir "estoy contigo"… sin invadir. Es una manera de promover la proximidad, el abrazo y la conexión serena entre las personas.</p>
+                <pCelebra la ternura, la proximidad, la vulnerabilidad y los gestos suaves como formas legítimas de conexión humana. Kawaii significa crear espacios donde el alma pueda respirar sin miedo, donde el juego, la belleza sencilla y el afecto sin exigencias nos acerquen.</p>
+                <p>Es un regalo amable frente a la distancia y la frialdad: una manera de cuidar, de mirar, de tocar, de decir "estoy contigo"… sin invadir. Promueve la proximidad, el abrazo y la conexión serena entre las personas.</p>
                 <p>Aquí, en este rincón de amaneceres compartidos, empezamos a practicarla con cada gesto.</p>
                 <p>Porque la ternura también es revolución. Y la dulzura, cuando es verdadera, transforma. Es una meditación experimentando la cercanía de los otros. Compartiremos los siguientes momentos:</p>
             </div>
@@ -235,7 +261,7 @@
         <div class="event-details">
             <p class="date">31 de agosto 2025 - Amanecer</p>
             <p class="location">Sunflower Field Valley</p>
-            <p class="datos para participación">Evento sutil y de conexión exclusivo para personas registradas </p>
+            <p class="event-note">Experiencia meditativa en grupo muy reducido con inscripción previa</p>
             <a href="mailto:2012creadores@gmail.com?subject=Registro%20RAVE%20KAWAII&body=Hola,%20me%20gustaría%20registrarme%20para%20el%20evento%20RAVE%20KAWAII." class="register-btn">Registrarse</a>
         </div>
     </div>
